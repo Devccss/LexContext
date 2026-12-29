@@ -42,10 +42,22 @@ Más del **70 %** de los estudiantes aprende inglés durante sus años de formac
 ---
 
 ## Capturas de pantalla
-<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_105506.gif" width="100" alt="Demostración">
-<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_105617.gif" width="100" alt="Demostración2">
-<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_110222.gif" width="100" alt="Demostración3">
-<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_112135.gif" width="100" alt="Demostración4">
+
+<table>
+  <tr>
+    <th>Administrador</th>
+    <th>Editor de contenido</th>
+    <th>Alumno</th>
+    <th>Editor de contenido / Material de estudio</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="Screenshots/az_recorder_20260708_105506.gif" width="150" alt="Administrador"></td>
+    <td align="center"><img src="Screenshots/az_recorder_20260708_105617.gif" width="150" alt="Editor de contenido"></td>
+    <td align="center"><img src="Screenshots/az_recorder_20260708_110222.gif" width="150" alt="Alumno"></td>
+    <td align="center"><img src="Screenshots/az_recorder_20260708_112135.gif" width="150" alt="Editor de contenido / Material de estudio"></td>
+  </tr>
+</table>
+
 
 ## Roles del sistema
 
