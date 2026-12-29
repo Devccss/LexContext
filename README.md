@@ -43,7 +43,7 @@ Más del **70 %** de los estudiantes aprende inglés durante sus años de formac
 
 ## Capturas de pantalla
 
-> Reemplaza las rutas por la ubicación real de tus imágenes en el repositorio (por ejemplo, dentro de `docs/screenshots/`).
+![Demostración del proyecto](/workspaces/LexContext/Screenshots/az_recorder_20260708_105506.gif)
 
 ### Versión móvil (Android)
 
