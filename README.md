@@ -47,19 +47,6 @@ Más del **70 %** de los estudiantes aprende inglés durante sus años de formac
 <img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_110222.gif" width="100" alt="Demostración3">
 <img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_112135.gif" width="100" alt="Demostración4">
 
-### Versión móvil (Android)
-| Inicio de sesión | Registro | Panel / Estadísticas | Detalle de ejercicio |
-| :---: | :---: | :---: | :---: |
-| ![Login móvil](docs/screenshots/mobile-login.png) | ![Registro móvil](docs/screenshots/mobile-register.png) | ![Dashboard](docs/screenshots/mobile-dashboard.png) | ![Ejercicio](docs/screenshots/mobile-exercise.png) |
-
-### Versión web
-
-| Inicio de sesión (Web) | Panel de gestión |
-| :---: | :---: |
-| ![Login web](docs/screenshots/web-login.png) | ![Panel web](docs/screenshots/web-panel.png) |
-
----
-
 ## Roles del sistema
 
 - **Administrador:** registro, edición, eliminación y verificación de usuarios; listado de cuentas y visualización de estadísticas generales de la aplicación.
