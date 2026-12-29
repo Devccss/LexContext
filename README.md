@@ -42,9 +42,10 @@ Más del **70 %** de los estudiantes aprende inglés durante sus años de formac
 ---
 
 ## Capturas de pantalla
-
-![Demostración del proyecto](/workspaces/LexContext/Screenshots/az_recorder_20260708_105506.gif)
-
+<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_105506.gif" width="100" alt="Demostración">
+<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_105617.gif" width="100" alt="Demostración2">
+<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_110222.gif" width="100" alt="Demostración3">
+<img src="/workspaces/LexContext/Screenshots/az_recorder_20260708_112135.gif" width="100" alt="Demostración4">
 ### Versión móvil (Android)
 
 | Inicio de sesión | Registro | Panel / Estadísticas | Detalle de ejercicio |
